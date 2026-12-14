@@ -4,6 +4,7 @@ An interactive 3×3 keyboard switch matrix demonstrating active-LOW MCU scanning
 
 <img width="880" alt="image" src="https://github.com/user-attachments/assets/c0b2917f-18a7-4697-9608-99c03c5359d4" />
 
+Link to live app: https://realityexpander.github.io/ECE-102-Simulate-Diode-No-Diode-Keyboard-Matrix-App/
 
 ## Run locally or on GitHub Pages
 
