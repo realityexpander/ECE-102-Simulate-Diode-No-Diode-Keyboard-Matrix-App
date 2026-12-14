@@ -28,7 +28,7 @@ body{font-size:13px;line-height:1.3}main{max-width:1440px;padding:10px 14px}head
       keys[row][col] = (readColumn(col) == LOW);</span>
   }
 }</pre><p class="small">Only the selected row is driven LOW; other row GPIOs are high impedance (Z). The animation is deliberately slowed. Animated dots/arrows represent conventional current from +3.3 V through the pull-up to the selected row. One representative path per LOW column is shown, not exact branch current.</p><p class="small">Ideal switches and diodes, digital thresholds assumed valid. No contact bounce, analog diode voltage drop, leakage, or firmware ghost suppression. Real designs must verify input LOW thresholds and settling time.</p></details>
-<footer>Keyboard Matrix Lab · Educational circuit simulation · ©2026 Chris Athanas</footer></main>
+<footer>Keyboard Matrix Lab · Educational circuit simulation · Copyright 2026 Chris Athanas<br>Link to GitHub <a href="https://github.com/realityexpander/ECE-102-Simulate-Diode-No-Diode-Keyboard-Matrix-App/blob/main/README.md">Source</a></footer></main>
 <script id="engine">
 // Nodes 0..2 = row, 3..5 = column. Each closed switch is C -> R;
 // without a diode it is also R -> C. A LOW column can reach the driven row.
