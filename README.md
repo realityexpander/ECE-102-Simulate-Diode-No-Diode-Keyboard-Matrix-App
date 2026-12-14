@@ -2,6 +2,9 @@
 
 An interactive 3×3 keyboard switch matrix demonstrating active-LOW MCU scanning, phantom keypresses (ghosting), and isolation using one diode per key.
 
+<img width="880" alt="image" src="https://github.com/user-attachments/assets/c0b2917f-18a7-4697-9608-99c03c5359d4" />
+
+
 ## Run locally or on GitHub Pages
 
 Open `index.html` in a modern browser. No dependencies, server, or network connection are required. To publish, put `index.html` and this README in a GitHub repository and enable GitHub Pages from the repository's Settings → Pages (deploy from your chosen branch/root).
