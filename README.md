@@ -17,10 +17,10 @@ The schematic and paired key matrices are shown side by side on desktop. Scan co
 
 ## Demonstration
 
-1. Select **Without diodes**, then click **Ghosting demo (1, 2, 4)**. It latches switches 1, 2, and 4 and pauses on Row 2.
+1. Select **Without diodes**, then click **Ghosting demo (1, 2, 4)**. It latches switches 1, 2, and 4 and pauses on Row 2, Column 2 in sequential mode.
 2. Observe that C1 and C2 are LOW, even though SW5 is open. The full-scan decoded display reports 1, 2, 4, and ghost key 5.
 3. Select **With diodes** without releasing the keys. C2 now reads HIGH during Row 2; the full-scan decoded display reports only 1, 2, and 4. The diode on SW1 prevents the reverse traversal in the phantom path.
-4. Use **Run**, **Pause**, or **Step row** to observe all three scan phases. Toggle any key by clicking its schematic switch or key button, or pressing 1–9 on a physical keyboard. Schematic switches also support Tab and Enter/Space. The speed slider slows the scanning for teaching; the Current flow checkbox toggles the bright yellow animated path overlays. Pausing freezes the selected row, not current animation (unless reduced-motion accessibility settings apply). Press all / Release all / Reset are also available.
+4. Use **Run**, **Pause**, or **Step** to observe the scan. The default sequential mode samples one column per step (nine steps per full matrix); optional parallel mode reads all three columns per row (three steps). The dashed outline identifies the sampled input and corresponding decoded key. The same speed slider sets the duration of each step in either mode. Toggle any key by clicking its schematic switch or key button, or pressing 1–9 on a physical keyboard. Schematic switches also support Tab and Enter/Space. The speed slider slows the scanning for teaching; the Current flow checkbox toggles the bright yellow animated path overlays. Pausing freezes the selected row and column sample, not current animation (unless reduced-motion accessibility settings apply). Press all / Release all / Reset are also available.
 
 ## Circuit
 
@@ -54,7 +54,7 @@ while (true) {
 }
 ```
 
-The live register shows current row GPIO and column input levels, as well as sampled key states. Samples are invalidated whenever switch or diode configuration changes; unsampled rows show `?`. The separate full-scan prediction computes all three scan phases for immediate comparison.
+The live register shows current row GPIO and column input levels, as well as sampled key states. Samples are invalidated whenever switch or diode configuration changes; unsampled keys show `?`. The register identifies the current column and its sampled logic level. Column inputs remain electrically connected regardless of which one is being read. The separate full-scan prediction computes all three scan phases for immediate comparison.
 
 ## Model and limitations
 
@@ -64,4 +64,5 @@ This is an ideal digital connectivity model, not SPICE: it does not calculate vo
 
 High-contrast blue and yellow highlights are supplemented by labels. Animated marks show conventional current direction, not electron flow. The diagram shows representative paths, not a unique physical current distribution in networks containing loops.
 
-©2026 Chris Athanas
+Copyright 2026 Chris Athanas
+
