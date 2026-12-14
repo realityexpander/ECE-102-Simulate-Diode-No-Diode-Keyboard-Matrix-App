@@ -2,7 +2,7 @@
 
 An interactive 3×3 keyboard switch matrix demonstrating active-LOW MCU scanning, phantom keypresses (ghosting), and isolation using one diode per key.
 
-<img width="880" alt="image" src="https://github.com/user-attachments/assets/c0b2917f-18a7-4697-9608-99c03c5359d4" />
+<img width="880" alt="image" src="https://github.com/user-attachments/assets/bf9b3566-7003-4c84-986c-75213bda5f26" />
 
 Link to live app: https://realityexpander.github.io/ECE-102-Simulate-Diode-No-Diode-Keyboard-Matrix-App/
 Conversation that generated the app: https://chatgpt.com/share/6b207bc2-e8ec-83e9-a371-9d4509313150
